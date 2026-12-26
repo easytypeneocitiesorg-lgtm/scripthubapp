@@ -1,23 +1,25 @@
-:root{--bg:#eef1ee;--panel:#1d3b34;--ink:#17211e;--accent:#b98a1f;--deco:"";font-family:"Segoe UI Variable Text","Segoe UI",sans-serif}
-[data-theme=christmas]{--bg:#f1f4f2;--panel:#5c1620;--accent:#2f7d52;--deco:"❄"}
-[data-theme=halloween]{--bg:#ece7f0;--panel:#2b1b3d;--accent:#c2560c;--deco:"☾"}
-[data-theme=thanksgiving]{--bg:#f2ede4;--panel:#4a2c17;--accent:#a8641a;--deco:"❧"}
-[data-theme=easter]{--bg:#f3f6ee;--panel:#43518a;--accent:#b4568a;--deco:"✿"}
-[data-theme=valentine]{--bg:#f8edf0;--panel:#6e1f45;--accent:#c92a55;--deco:"♥"}
-[data-theme=newyear]{--bg:#eceef4;--panel:#111b3c;--accent:#a8841c;--deco:"✦"}
-[data-theme=independence]{--bg:#f0f2f6;--panel:#172f5e;--accent:#b51f33;--deco:"★"}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}#root{height:100vh;display:flex;flex-direction:column}
-header,.bar,.settings,nav div{display:flex;gap:8px;align-items:center}
-header{background:var(--panel);color:#fff;padding:10px 16px;border-bottom:3px solid var(--accent)}header span{flex:1;opacity:.8}
-header b::after{content:var(--deco);margin-left:8px;display:inline-block;animation:drift 4s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translateY(3px) rotate(12deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-button,select,input{font:inherit;padding:5px 10px;border:1px solid #8886;border-radius:3px;background:#fff;color:var(--ink)}
-:focus-visible{outline:2px solid var(--accent)}.settings{flex-wrap:wrap;padding:12px 16px;gap:18px}.settings label{display:flex;gap:6px;align-items:center}
-main{flex:1;display:grid;grid-template-columns:300px 1fr;min-height:0}nav{overflow:auto;padding:10px;border-right:1px solid #8884}
-nav>input{width:100%;margin-bottom:6px}nav select{flex:1;min-width:0}
-.row{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #8883;background:none;border-radius:0;padding:10px 8px}
-.row.on{box-shadow:inset 3px 0 var(--accent);background:#fff}.row span,.row small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;opacity:.75}
-em{margin-left:8px;color:var(--accent);font-style:normal;font-size:.85em}
-article{display:flex;flex-direction:column;min-width:0;min-height:0;padding:12px 16px}h1{flex:1;font-size:1.15rem;margin:0}
-pre{flex:1;overflow:auto;background:#14191c;color:#dde3e0;padding:14px;margin:10px 0 0;font:13px/1.55 "Cascadia Code",Consolas,monospace}
-.comment{color:#8a9a94}.string{color:#b9d77c}.keyword{color:#f0a4c0}.number,.boolean{color:#efc06b}.function{color:#8cc8f0}
+:root{--bg:#f3f5f4;--side:#14241f;--accent:#1f7a5c;--ink:#18201d;--deco:"";font-family:"Instrument Sans Variable","Segoe UI",sans-serif}
+[data-theme=christmas]{--bg:#f1f4f2;--side:#5c1620;--accent:#2f7d52;--deco:"❄"}
+[data-theme=halloween]{--bg:#ece7f0;--side:#2b1b3d;--accent:#c2560c;--deco:"☾"}
+[data-theme=thanksgiving]{--bg:#f2ede4;--side:#4a2c17;--accent:#a8641a;--deco:"❧"}
+[data-theme=easter]{--bg:#f3f6ee;--side:#43518a;--accent:#b4568a;--deco:"✿"}
+[data-theme=valentine]{--bg:#f8edf0;--side:#6e1f45;--accent:#c92a55;--deco:"♥"}
+[data-theme=newyear]{--bg:#eceef4;--side:#111b3c;--accent:#a8841c;--deco:"✦"}
+[data-theme=independence]{--bg:#f0f2f6;--side:#172f5e;--accent:#b51f33;--deco:"★"}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}
+.app{display:grid;grid-template-columns:232px 1fr;height:100vh}
+aside{background:var(--side);color:#fff;display:flex;flex-direction:column;padding:20px 12px 12px;min-height:0;position:relative;overflow:hidden}
+aside::after{content:var(--deco);position:absolute;right:-16px;bottom:56px;font-size:9rem;opacity:.07;pointer-events:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;padding:0 10px 22px}.brand i{width:10px;height:22px;background:var(--accent);box-shadow:14px 0 #fff9;margin-right:14px;filter:brightness(1.5)}
+nav{flex:1;overflow:auto}aside button{display:flex;justify-content:space-between;width:100%;background:none;color:#fffc;text-align:left;font-weight:500}
+aside button:hover,aside button.on{background:#ffffff17;color:#fff}aside small{opacity:.6}aside p{font-size:.78rem;opacity:.6;margin:10px;line-height:1.4}
+main{overflow:auto;padding:26px 32px}main>*{max-width:860px}.top,.head,.tools,.loader,.field{display:flex;align-items:center;gap:10px}
+h1{font-size:1.5rem;letter-spacing:-.015em;margin:0 0 4px;flex:1}h2{font-size:1.05rem;margin:0}.tools{margin:14px 0 18px}.tools input{flex:1}
+button,select,input{font:inherit;border-radius:6px;padding:8px 12px;border:1px solid #0002;background:#fff;color:var(--ink)}
+button{cursor:pointer;background:var(--accent);color:#fff;border:0;font-weight:600}button.ghost{background:#fff;color:var(--ink);border:1px solid #0002}
+button.link{background:none;color:var(--accent);padding:0}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card,.panel{background:#fff;border-radius:8px;padding:18px 20px;margin-bottom:10px;box-shadow:0 1px 2px #0000000f}
+.head small{margin-left:auto;opacity:.55}em{font-style:normal;font-size:.75rem;font-weight:700;background:var(--accent);color:#fff;border-radius:4px;padding:2px 7px}
+.muted{opacity:.65;margin:6px 0 12px;line-height:1.45}
+.loader{background:#131a18;border-radius:6px;padding:6px 6px 6px 14px}.loader code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;color:#d5e5de;font:.86rem/2.2 "Cascadia Code",Consolas,monospace;user-select:all}
+.loader button{min-width:84px}.field{justify-content:space-between;padding:10px 0;border-bottom:1px solid #0001}.field:last-child{border:0}
