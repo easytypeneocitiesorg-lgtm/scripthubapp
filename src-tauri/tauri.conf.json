@@ -1,0 +1,4 @@
+{"productName":"Script Shelf","version":"1.0.0","identifier":"app.scriptshelf.desktop",
+"build":{"frontendDist":"../dist","beforeBuildCommand":"npm run build"},
+"app":{"windows":[{"title":"Script Shelf","width":1180,"height":760,"minWidth":820,"minHeight":520}],"security":{"csp":"default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"}},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico","icons/icon.png"],"windows":{"webviewInstallMode":{"type":"embedBootstrapper"}}}}
